@@ -1,0 +1,198 @@
+{
+  "manifest": {
+    "version": "1.0",
+    "date": "2026-12-03",
+    "description": "Product integration manifest - 15 verified Tak Makaron products from img_report.txt",
+    "totalProducts": 15,
+    "source": "img_report.txt image analysis",
+    "dataQuality": "100% verified - no invented specifications"
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "هیپوتاک پرتقال",
+      "englishName": "Hippotak Orange",
+      "category": "Kids Snacks",
+      "tag": "تنقلات کودکان",
+      "imageFile": "Hippotak_Orange-EN.png",
+      "dimensions": "1000x1000",
+      "fileSize": "120KB",
+      "verified": true
+    },
+    {
+      "id": 2,
+      "name": "پیکوتک توت‌فرنگی",
+      "englishName": "Picotak Strawberry",
+      "category": "Kids Snacks",
+      "tag": "تنقلات کودکان",
+      "imageFile": "Picotak-Adultn_Strawberry-EN.png",
+      "dimensions": "1000x1000",
+      "fileSize": "127KB",
+      "verified": true
+    },
+    {
+      "id": 3,
+      "name": "پیکوتک موز یونیکورن",
+      "englishName": "Picotak Unicorn Banana",
+      "category": "Kids Snacks",
+      "tag": "تنقلات کودکان",
+      "imageFile": "Picotak-Unicorn_Banana-EN.png",
+      "dimensions": "1000x1000",
+      "fileSize": "121KB",
+      "verified": true
+    },
+    {
+      "id": 4,
+      "name": "پیکوتک شکلات یونیکورن",
+      "englishName": "Picotak Unicorn Chocolate",
+      "category": "Kids Snacks",
+      "tag": "تنقلات کودکان",
+      "imageFile": "Picotak-Unicorn_Chocolate-EN-1.png",
+      "dimensions": "1000x1000",
+      "fileSize": "110KB",
+      "verified": true
+    },
+    {
+      "id": 5,
+      "name": "پیکوتک شیری",
+      "englishName": "Picotak Milky 300g",
+      "category": "Kids Snacks",
+      "weight": "۳۰۰ گرم",
+      "tag": "تنقلات کودکان",
+      "imageFile": "picotak-milky-300g.jpg",
+      "dimensions": "1000x1000",
+      "fileSize": "149KB",
+      "verified": true
+    },
+    {
+      "id": 6,
+      "name": "پیکوتک پرتقال",
+      "englishName": "Picotak Orange 300g",
+      "category": "Kids Snacks",
+      "weight": "۳۰۰ گرم",
+      "tag": "تنقلات کودکان",
+      "imageFile": "picotak-orange-300g.jpg",
+      "dimensions": "1000x1000",
+      "fileSize": "197KB",
+      "verified": true
+    },
+    {
+      "id": 7,
+      "name": "لازانیا",
+      "englishName": "Lasagna 250g",
+      "category": "Pasta",
+      "weight": "۲۵۰ گرم",
+      "tag": "پاستا",
+      "imageFile": "Lasagna-250g-1536x1536.png",
+      "dimensions": "1536x1536",
+      "fileSize": "984KB",
+      "verified": true
+    },
+    {
+      "id": 8,
+      "name": "لازانیا",
+      "englishName": "Lasagna 450g",
+      "category": "Pasta",
+      "weight": "۴۵۰ گرم",
+      "tag": "پاستا",
+      "imageFile": "Lasagna-450g-1536x1536.png",
+      "dimensions": "1536x1536",
+      "fileSize": "1.3MB",
+      "verified": true
+    },
+    {
+      "id": 9,
+      "name": "پنه ریگاته",
+      "englishName": "Penne Rigate",
+      "category": "Pasta",
+      "tag": "پاستا",
+      "imageFile": "penne-rigate-2.jpg",
+      "dimensions": "1080x1080",
+      "fileSize": "428KB",
+      "verified": true
+    },
+    {
+      "id": 10,
+      "name": "پنه ریگاته سبزیجات",
+      "englishName": "Penne Rigate Vegetables",
+      "category": "Pasta",
+      "tag": "پاستا",
+      "imageFile": "penne-rigate-vegetables-1.jpg",
+      "dimensions": "1080x1080",
+      "fileSize": "432KB",
+      "verified": true
+    },
+    {
+      "id": 11,
+      "name": "پاستای الفبای آموزشی",
+      "englishName": "Alphabet Pasta 1",
+      "category": "Pasta",
+      "tag": "پاستا",
+      "imageFile": "alphabet-1.jpg",
+      "dimensions": "1000x1000",
+      "fileSize": "128KB",
+      "verified": true
+    },
+    {
+      "id": 12,
+      "name": "پاستای آماده سبزیجات",
+      "englishName": "Ready Pasta Veg",
+      "category": "Ready Meal",
+      "tag": "آماده پخت",
+      "imageFile": "Ready-Pasta-Veg.jpg",
+      "dimensions": "1000x1000",
+      "fileSize": "202KB",
+      "verified": true
+    },
+    {
+      "id": 13,
+      "name": "آرد پیتزا",
+      "englishName": "Hover Pizza Flour 500g",
+      "category": "Flour",
+      "weight": "۵۰۰ گرم",
+      "tag": "آماده پخت",
+      "imageFile": "Hover_Pizza-Flour_500g.jpg",
+      "dimensions": "1000x1000",
+      "fileSize": "171KB",
+      "verified": true
+    },
+    {
+      "id": 14,
+      "name": "پاپ کورن",
+      "englishName": "Pop Corn",
+      "category": "Snack",
+      "tag": "تنقل",
+      "imageFile": "pop-corn-1-1.jpg",
+      "dimensions": "1080x1080",
+      "fileSize": "134KB",
+      "verified": true
+    },
+    {
+      "id": 15,
+      "name": "پاستای الفبای آموزشی ۳",
+      "englishName": "Alphabet Pasta 3",
+      "category": "Educational Pasta",
+      "tag": "پاستا",
+      "imageFile": "alphabet-3.jpg",
+      "dimensions": "1080x1080",
+      "fileSize": "144KB",
+      "verified": true
+    }
+  ],
+  "integration": {
+    "component": "Featured.tsx",
+    "dataFile": "data.ts",
+    "totalFeaturedProducts": 6,
+    "allProductsCount": 15,
+    "designPreserved": true,
+    "usingExistingLayout": true
+  },
+  "notes": [
+    "All 15 products from img_report.txt analysis",
+    "No invented specifications",
+    "No duplicate products",
+    "Using verified image filenames from img_report",
+    "Integrated into existing Featured component",
+    "Preserves Tak Makaron website design"
+  ]
+}

@@ -1,0 +1,230 @@
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 90px 0;
+}
+
+.section--tint {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+}
+
+.section-head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+
+.kicker {
+  display: inline-block;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.section-head h2,
+.story__text h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.section-head p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+/* ---------- Categories ---------- */
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.cat {
+  padding: 16px 16px 24px;
+  border-radius: var(--radius);
+  text-align: center;
+  transition: transform 0.5s var(--ease), box-shadow 0.5s;
+}
+
+.cat:hover,
+.prod:hover,
+.rec:hover {
+  box-shadow: 0 22px 60px rgba(120, 60, 10, 0.22),
+    inset 0 1px 0 #fff;
+}
+
+.cat__img {
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.cat__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+
+.cat:hover img,
+.prod:hover img,
+.rec:hover img {
+  transform: scale(1.07);
+}
+
+.cat h3 {
+  margin-top: 16px;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.cat p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+/* ---------- Products ---------- */
+.prod-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.prod {
+  min-width: 0;
+  padding: 14px;
+  border-radius: var(--radius);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s;
+}
+
+.prod__tag {
+  position: absolute;
+  top: 24px;
+  inset-inline-start: 24px;
+  z-index: 2;
+  padding: 2px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary-2), var(--primary));
+}
+
+.prod__img {
+  aspect-ratio: 1;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.prod__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+
+.prod__info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 6px 4px;
+}
+
+.prod__info h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.prod__weight {
+  flex-shrink: 0;
+  padding: 2px 12px;
+  border-radius: 999px;
+  background: rgba(232, 89, 12, 0.1);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* ---------- Mobile Product Cards Refinement ---------- */
+@media (max-width: 600px) {
+  .cat-grid,
+  .prod-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .cat {
+    min-width: 0;
+    padding: 10px 10px 16px;
+    border-radius: 20px;
+  }
+
+  .cat__img {
+    border-radius: 14px;
+  }
+
+  .cat h3 {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .cat p {
+    font-size: 0.78rem;
+    line-height: 1.7;
+  }
+
+  .prod {
+    min-width: 0;
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .prod__img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+  }
+
+  .prod__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .prod__info {
+    min-width: 0;
+    padding: 9px 2px 2px;
+    gap: 7px;
+  }
+
+  .prod__info h3 {
+    min-width: 0;
+    font-size: 0.88rem;
+    line-height: 1.7;
+  }
+
+  .prod__weight {
+    padding: 2px 8px;
+    font-size: 0.75rem;
+  }
+
+  .prod__tag {
+    top: 16px;
+    inset-inline-start: 16px;
+    padding: 2px 9px;
+    font-size: 0.7rem;
+  }
+}
+

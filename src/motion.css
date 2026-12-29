@@ -1,0 +1,161 @@
+
+/* ---------- Reveal animations ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(34px) scale(0.98);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease), box-shadow 0.5s;
+  transition-delay: var(--d, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.cat.reveal.is-visible:hover,
+.prod.reveal.is-visible:hover,
+.rec.reveal.is-visible:hover {
+  transform: translateY(-8px);
+  transition-delay: 0ms;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-18px) rotate(2deg);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes dropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 960px) {
+  .hero__grid,
+  .story {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 120px;
+  }
+
+  .hero__visual {
+    height: 380px;
+    max-width: 440px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  .hero__card--main {
+    width: 240px;
+    height: 240px;
+    right: 40px;
+  }
+
+  .hero__card--a {
+    width: 150px;
+    height: 150px;
+  }
+
+  .hero__card--b {
+    width: 160px;
+    height: 160px;
+  }
+
+  .cat-grid,
+  .prod-grid,
+  .rec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    position: absolute;
+    top: calc(100% + 10px);
+    inset-inline: 0;
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.88);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.35s, transform 0.35s var(--ease), visibility 0.35s;
+  }
+
+  .nav--open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  /* Mobile: two columns for categories and products */
+  .cat-grid,
+  .prod-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Recipes remain single-column */
+  .rec-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story__text {
+    padding: 28px 22px;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr;
+    padding: 26px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

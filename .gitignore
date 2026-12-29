@@ -1,0 +1,33 @@
+﻿# Ignore everything in the project root by default
+/*
+
+# Keep files required to build the React/Vite website
+!/.gitignore
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+
+# Keep the active website source and public assets
+!/src/
+!/public/
+
+# Exclude backups and temporary source files
+src/**/*-backup.*
+src/**/*-before-*.*
+src/**/main.tsx.empty-backup
+src copy/
+takmakaron_catalog_recovery/
+
+# Exclude local tools, WordPress files and generated output
+node_modules/
+dist/
+wordpress-export/
+.vscode/
+.claude/
+.agents/
+
+# Ignore backup files anywhere inside src
+/src/**/*backup*
+/src/**/*before*
